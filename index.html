@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f8fb">
+  <meta name="description" content="Piyumi Nipunika, an Electrical and Electronic Engineering undergraduate at the University of Peradeniya. Explore robotics projects, real hardware, ROS 2 simulations and ongoing robot-learning research.">
+  <meta property="og:title" content="Piyumi Nipunika | Robotics & Engineering">
+  <meta property="og:description" content="From a robot on the workbench to autonomous navigation in simulation. Projects, experiments and research by Piyumi Nipunika.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://piyuminipunika.github.io/">
+  <title>Piyumi Nipunika | Robotics & Engineering</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container navigation">
+      <a class="brand" href="#home" aria-label="Piyumi Nipunika, home"><span class="monogram" aria-hidden="true">pn.</span><span>Piyumi Nipunika<small>Robotics & engineering</small></span></a>
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation"><a href="#projects">Projects</a><a href="#research">Research</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+      <div class="navigation-actions"><button class="theme-toggle" type="button" aria-label="Switch to dark theme" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.4A8.6 8.6 0 0 1 9.6 3.5 8.7 8.7 0 1 0 20.5 14.4Z"/></svg><span class="theme-label">Dark</span></button><button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="main-nav"><span>Menu</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button></div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="container hero-layout">
+        <div class="hero-copy">
+          <p class="eyebrow">Robotics · autonomy · robot learning</p>
+          <h1 id="hero-title">Piyumi<br><span>Nipunika.</span></h1>
+          <p class="hero-lead">From a robot on the workbench<br class="desktop-break"> to a world of possibilities.</p>
+          <p class="hero-description">I'm an Electrical & Electronic Engineering undergraduate at the <strong>University of Peradeniya</strong>, exploring how robots sense, navigate and learn.</p>
+          <div class="button-row"><a class="button button-primary" href="#projects">Explore my projects</a><a class="button button-outline" href="https://github.com/piyuminipunika" target="_blank" rel="noopener noreferrer">GitHub profile</a></div>
+          <div class="hero-footnote"><span>Sri Lanka</span><span>Building & learning in public</span></div>
+        </div>
+        <div class="hero-board" aria-label="Photographs and screenshots from my projects">
+          <div class="board-heading"><span>Inside the workbench</span><span class="board-tag">Real projects</span></div>
+          <figure class="hero-hardware">
+            <!-- PHOTO: FPGA hero. Replacing this file also updates its project gallery. -->
+            <a href="assets/images/fpga-robot.jpeg" class="zoom-link" data-lightbox data-caption="FPGA line-follower robot — hardware photograph from the project repository."><img src="assets/images/fpga-robot.jpeg" width="960" height="1280" alt="Top view of my wheeled FPGA line-follower robot, showing the electronics and battery pack" fetchpriority="high" decoding="async"><span class="image-hint">View photo</span></a>
+            <figcaption><span>Hardware</span><strong>Built on the workbench.</strong></figcaption>
+          </figure>
+          <figure class="hero-simulation">
+            <!-- PHOTO: TurtleBot demo frame. -->
+            <a href="assets/images/turtlebot-navigation.png" class="zoom-link" data-lightbox data-caption="TurtleBot3 room navigation — still frame from the public project demonstration."><img src="assets/images/turtlebot-navigation.png" width="854" height="480" alt="A frame from my TurtleBot3 autonomous navigation demonstration" decoding="async"><span class="image-hint">View screenshot</span></a>
+            <figcaption><span>Simulation</span><strong>Tested in a virtual world.</strong></figcaption>
+          </figure>
+          <div class="board-note"><span>Sense.</span><span>Plan.</span><span>Move.</span><span>Learn.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section work-section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-heading"><div><p class="eyebrow">Selected projects</p><h2 id="projects-title">A closer look<br>at the work.</h2></div><p>Hardware builds, autonomous navigation and machine learning. Open a photograph to see the details, or explore the code behind it.</p></div>
+        <div class="project-toolbar"><div class="filters" role="group" aria-label="Filter projects"><button type="button" class="filter is-active" data-filter="all" aria-pressed="true">All projects</button><button type="button" class="filter" data-filter="robotics" aria-pressed="false">Robotics</button><button type="button" class="filter" data-filter="hardware" aria-pressed="false">Hardware</button><button type="button" class="filter" data-filter="ml" aria-pressed="false">Machine learning</button></div><p id="filter-status" class="filter-status" aria-live="polite">4 projects</p></div>
+
+        <div class="project-grid">
+          <article class="project-card" data-category="robotics hardware" id="project-fpga">
+            <figure class="project-figure hardware-figure">
+              <!-- PHOTO: FPGA sensor array. Keep filename + extension identical to replace without editing HTML. -->
+              <a class="zoom-link" href="assets/images/fpga-sensors.jpeg" data-lightbox data-caption="FPGA line follower — close-up of the IR sensor array. Original hardware photo from the public repository."><img src="assets/images/fpga-sensors.jpeg" alt="Close-up of the FPGA line-follower robot's front infrared sensor array" width="1280" height="960" loading="lazy" decoding="async"><span class="image-hint">View photo</span></a><figcaption>Hardware photograph · IR sensor array</figcaption>
+            </figure>
+            <div class="project-content"><div class="project-meta"><span class="category-label">Embedded robotics</span><span class="status">Public project</span></div><h3>FPGA line-follower robot</h3><p>A physical robot controlled with Verilog: sensing the line, adjusting motor speed with PWM and recovering when the line is lost.</p><ul class="tags" aria-label="Project technologies"><li>FPGA</li><li>Verilog</li><li>Motor control</li></ul>
+              <div class="gallery-strip" aria-label="FPGA project photographs"><a href="assets/images/fpga-robot.jpeg" data-lightbox data-caption="FPGA line follower — full robot from above." aria-label="Enlarge the full FPGA robot photograph"><img src="assets/images/fpga-robot.jpeg" width="960" height="1280" loading="lazy" alt="Full robot"></a><a href="assets/images/fpga-bottom.jpeg" data-lightbox data-caption="FPGA line follower — underside and mechanical layout." aria-label="Enlarge the underside photograph"><img src="assets/images/fpga-bottom.jpeg" width="960" height="1280" loading="lazy" alt="Underside of the robot"></a><span>Explore the build</span></div>
+              <details class="project-details"><summary>Inside the project</summary><p>The repository documents the hardware and HDL control logic. The photos show the physical build, including the sensors and chassis.</p></details>
+              <div class="project-links"><a href="https://github.com/piyuminipunika/fpga-line-follower-robot" target="_blank" rel="noopener noreferrer">View project & code</a></div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="robotics" id="project-turtlebot">
+            <figure class="project-figure screen-figure">
+              <!-- PHOTO: TurtleBot3 navigation. -->
+              <a class="zoom-link" href="assets/images/turtlebot-navigation.png" data-lightbox data-caption="TurtleBot3 autonomous room navigation — exact still frame from the project's demonstration video."><img src="assets/images/turtlebot-navigation.png" alt="TurtleBot3 navigation demonstration showing the robot's simulated navigation environment" width="854" height="480" loading="lazy" decoding="async"><span class="image-hint">View screenshot</span></a><figcaption>Simulation · frame from the navigation demo</figcaption>
+            </figure>
+            <div class="project-content"><div class="project-meta"><span class="category-label">Autonomous navigation</span><span class="status">Simulation project</span></div><h3>TurtleBot3 indoor navigation</h3><p>From an unknown house to named destinations: mapping with SLAM, localization with AMCL and navigation with Nav2.</p><ul class="tags" aria-label="Project technologies"><li>ROS 2</li><li>Gazebo</li><li>SLAM & Nav2</li></ul>
+              <div class="gallery-strip" aria-label="TurtleBot3 project screenshots"><a href="assets/images/turtlebot-mapping.png" data-lightbox data-caption="TurtleBot3 autonomous SLAM mapping — exact frame from the public mapping demo." aria-label="Enlarge the mapping demonstration"><img src="assets/images/turtlebot-mapping.png" width="854" height="480" loading="lazy" alt="SLAM mapping demonstration"></a><a href="assets/images/turtlebot-navigation.png" data-lightbox data-caption="TurtleBot3 autonomous room navigation — exact demo frame." aria-label="Enlarge the navigation demonstration"><img src="assets/images/turtlebot-navigation.png" width="854" height="480" loading="lazy" alt="Navigation demonstration"></a><span>Mapping to navigation</span></div>
+              <details class="project-details"><summary>Inside the project</summary><p>The public repository describes the TurtleBot3 Waffle Pi setup, frontier exploration, saved maps and room navigation. Demonstrations were recorded in simulation.</p></details>
+              <div class="project-links"><a href="https://github.com/piyuminipunika/turtlebot3-autonomous-navigation-ros2" target="_blank" rel="noopener noreferrer">View project & code</a><a href="https://github.com/user-attachments/assets/3923b081-d822-4a98-8d88-b78218e747d0" target="_blank" rel="noopener noreferrer">Watch demo</a></div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="robotics" id="project-obstacles">
+            <figure class="project-figure screen-figure">
+              <!-- PHOTO: Obstacle-avoidance demo. -->
+              <a class="zoom-link" href="assets/images/obstacle-avoidance.png" data-lightbox data-caption="ROS 2 obstacle avoidance — still frame from the project's Gazebo demonstration."><img src="assets/images/obstacle-avoidance.png" alt="Gazebo simulation of a mobile robot avoiding obstacles with a LiDAR-based state machine" width="1920" height="1080" loading="lazy" decoding="async"><span class="image-hint">View screenshot</span></a><figcaption>Simulation · frame from the obstacle-avoidance demo</figcaption>
+            </figure>
+            <div class="project-content"><div class="project-meta"><span class="category-label">Robot control</span><span class="status">Simulation project</span></div><h3>Sense, decide, avoid.</h3><p>A LiDAR-guided mobile robot using a finite state machine to move, stop, turn and recover as it encounters obstacles.</p><ul class="tags" aria-label="Project technologies"><li>ROS 2 Jazzy</li><li>LiDAR</li><li>Python & FSM</li></ul><details class="project-details"><summary>Inside the project</summary><p>The controller uses sensor readings to select motion states and adjust speed. The repository includes its Gazebo environment and a recorded demonstration.</p></details><div class="project-links"><a href="https://github.com/piyuminipunika/ROS2-Obstacle-Avoidance-Robot" target="_blank" rel="noopener noreferrer">View project & demo</a></div></div>
+          </article>
+
+          <article class="project-card" data-category="ml" id="project-mnist">
+            <figure class="project-figure dataset-figure">
+              <!-- PHOTO: Original MNIST dataset mosaic from the project. -->
+              <a class="zoom-link" href="assets/images/mnist-samples.png" data-lightbox data-caption="MNIST handwritten-digit samples — original dataset mosaic from the Neuro Vision project repository."><img src="assets/images/mnist-samples.png" alt="A mosaic of handwritten MNIST digit samples used by the Neuro Vision project" width="1400" height="1680" loading="lazy" decoding="async"><span class="image-hint">View figure</span></a><figcaption>Dataset samples · original project asset</figcaption>
+            </figure>
+            <div class="project-content"><div class="project-meta"><span class="category-label">Machine learning</span><span class="status">Coursework study</span></div><h3>Neuro Vision: MNIST study</h3><p>A comparative study of image features, classical classifiers, neural networks and clustering for handwritten digits.</p><ul class="tags" aria-label="Project technologies"><li>PyTorch</li><li>scikit-learn</li><li>CNN & clustering</li></ul><div class="gallery-strip" aria-label="MNIST evaluation figures"><a class="figure-thumb" href="assets/images/mnist-confusion.png" data-lightbox data-caption="CNN confusion matrix — original evaluation plot from the Neuro Vision repository." aria-label="Enlarge the CNN confusion matrix"><img src="assets/images/mnist-confusion.png" width="1260" height="1080" loading="lazy" alt="CNN confusion matrix"></a><a class="figure-thumb" href="assets/images/mnist-comparison.png" data-lightbox data-caption="Validation and test comparison — original evaluation figure from the Neuro Vision repository." aria-label="Enlarge the validation and test comparison"><img src="assets/images/mnist-comparison.png" width="2000" height="1000" loading="lazy" alt="Validation and test model comparison"></a><span>Inspect the results</span></div><details class="project-details"><summary>Inside the project</summary><p>The repository contains notebooks, exported figures and evaluation files. The cover shows dataset samples; the gallery contains the project’s exported evaluation plots. Experimental details are documented with the source.</p></details><div class="project-links"><a href="https://github.com/piyuminipunika/Neuro-Vision-MNIST" target="_blank" rel="noopener noreferrer">Explore notebooks & results</a></div></div>
+          </article>
+        </div>
+
+        <div class="learning-panel"><div><p class="eyebrow">Learning in public</p><h3>The notes behind the projects.</h3><p>Small experiments and practical explanations that make the next build possible.</p></div><div class="learning-links"><a href="https://github.com/piyuminipunika/ROS2-Robotics-Zero-to-Advanced" target="_blank" rel="noopener noreferrer"><strong>ROS 2: Zero to Advanced</strong><span>My growing collection of ROS 2 lessons and examples.</span></a><a href="https://github.com/piyuminipunika/ROS2-Robot-Path-Planning-Algorithms" target="_blank" rel="noopener noreferrer"><strong>RoboPath Lab</strong><span>Interactive path-planning experiments and visual explanations.</span></a></div></div>
+      </div>
+    </section>
+
+    <section class="section research-section" id="research" aria-labelledby="research-title">
+      <div class="container research-layout"><div class="research-copy"><p class="eyebrow">On the research desk</p><span class="status status-progress">Work in progress</span><h2 id="research-title">Learning to navigate<br>from vision.</h2><p class="section-lead">Exploring a VAE + PPO approach to visual navigation in ROS 2 Jazzy and Gazebo Harmonic.</p><p>My current work connects a simulated robot, RGB observations and collision sensing. The learning pipeline and evaluation are being developed as part of an ongoing research exploration.</p><dl class="research-facts"><div><dt>Current focus</dt><dd>Simulation, data collection and visual representations</dd></div><div><dt>Next experiments</dt><dd>Policy training and navigation evaluation</dd></div></dl></div>
+        <div class="research-visual">
+          <!-- PHOTO: VISUAL-NAV. To add your own screenshot, insert the research-photo example from the guide immediately after this comment. -->
+          <div class="pipeline-panel" role="group" aria-label="Conceptual visual-navigation pipeline"><p class="pipeline-caption">The approach</p><ol class="pipeline"><li><span class="pipeline-icon" aria-hidden="true">RGB</span><div><strong>Observe the environment</strong><p>Camera images from the simulated robot</p></div></li><li><span class="pipeline-icon" aria-hidden="true">VAE</span><div><strong>Learn a representation</strong><p>Encode images into a compact latent vector</p></div></li><li><span class="pipeline-icon" aria-hidden="true">PPO</span><div><strong>Learn navigation actions</strong><p>Train and evaluate a control policy</p></div></li></ol><p class="pipeline-note">Conceptual pipeline · experiments in progress</p></div>
+          <p class="research-caption">Research interests: visual navigation, robot learning and the challenges of moving from simulation to a physical robot.</p>
+        </div>
+      </div>
+      <div class="container"><div class="next-project"><span class="status status-planning">Early design</span><div><h3>Also exploring: Micromouse</h3><p>Compact hardware, wall sensing and maze-solving algorithms. Hardware choices and the robot design are still being explored.</p></div></div></div>
+    </section>
+
+    <section class="section about-section" id="about" aria-labelledby="about-title"><div class="container about-layout"><div><p class="eyebrow">A little about me</p><h2 id="about-title">Curious about the whole system.</h2><p class="section-lead">I enjoy connecting the pieces: sensing, code, electronics and control.</p><p>I'm studying Electrical & Electronic Engineering at the University of Peradeniya, Sri Lanka. My projects give me a way to turn what I learn into something I can build, observe and improve.</p><p>I'm especially interested in autonomous navigation and robot learning, and in documenting the process clearly enough for someone else to follow.</p></div><div class="toolkit"><h3>My working toolkit</h3><div><h4>Robotics & simulation</h4><p>ROS 2 Jazzy · Gazebo Harmonic · RViz2 · Nav2 · SLAM</p></div><div><h4>Programming & learning</h4><p>Python · C++ · PyTorch · scikit-learn · Git · Linux</p></div><div><h4>Hardware & control</h4><p>Verilog · FPGA · Embedded systems · MATLAB · Control systems</p></div></div></div></section>
+
+    <section class="contact-section" id="contact" aria-labelledby="contact-title"><div class="container contact-layout"><div><p class="eyebrow">Let's connect</p><h2 id="contact-title">Have a robotics idea<br>in mind?</h2><p>I'm interested in robotics research, thoughtful engineering and learning with others.</p></div><a class="button button-primary" href="https://github.com/piyuminipunika" target="_blank" rel="noopener noreferrer">Find me on GitHub</a></div></section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-layout"><span>© <span id="year">2026</span> Piyumi Nipunika</span><span>Robotics · Research · Engineering</span><a href="#home">Back to top</a></div></footer>
+
+  <dialog id="photo-dialog" class="photo-dialog" aria-labelledby="photo-dialog-title"><div class="dialog-toolbar"><h2 id="photo-dialog-title">Project image</h2><form method="dialog"><button class="dialog-close" type="submit" aria-label="Close image viewer">Close <span aria-hidden="true">×</span></button></form></div><img id="dialog-image" alt=""><p id="dialog-caption"></p><a id="dialog-original" href="#" target="_blank" rel="noopener noreferrer">Open original image</a></dialog>
+</body>
+</html>
