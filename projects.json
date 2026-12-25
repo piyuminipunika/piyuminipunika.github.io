@@ -2,6 +2,42 @@
   "version": 1,
   "projects": [
     {
+      "id": "bd0a978e-32d0-44ba-97f8-78e243985f94",
+      "title": "RoboPath Lab",
+      "label": "Robotics & Autonomous Navigation",
+      "status": "Independent Project | Active Development",
+      "category": [
+        "robotics",
+        "software"
+      ],
+      "description": "An interactive learning platform I developed to explore robotic path planning and optimization algorithms through step-by-step visualizations, customizable environments and robot simulations.",
+      "details": "RoboPath Lab is an independently developed interactive educational platform designed to make robotic path planning and autonomous navigation algorithms easier to understand through visualization and experimentation.\n\nI developed this platform as part of my self-directed learning journey in robotics, combining theoretical algorithm analysis with practical implementation and simulation.\n\nThe platform allows users to construct custom grid environments, place obstacles, select start and goal positions, and observe algorithm execution step by step. Users can explore search behaviour, visualize generated paths and examine performance metrics such as expanded nodes, path length and execution time.\n\nThe project also explores dynamic replanning using D* Lite and Artificial Potential Field (APF) navigation with configurable attractive and repulsive forces.\n\nBeyond browser-based visualization, RoboPath Lab provides access to a locally installed ROS 2 Jazzy and Gazebo Harmonic simulation featuring LiDAR-based obstacle avoidance, interactive goal selection and automatic recovery.\n\nThe platform is continuously evolving as I explore additional navigation algorithms and robotic simulation techniques.",
+      "technologies": [
+        "ROS 2",
+        "Gazebo",
+        "Path Planning",
+        "Python",
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "Algorithm Visualization",
+        "Autonomous Navigation",
+        "Artificial Potential Fields",
+        "D* Lite",
+        "LiDAR"
+      ],
+      "github": "https://github.com/piyuminipunika/ROS2-Robot-Path-Planning-Algorithms",
+      "video": "https://piyuminipunika.github.io/ROS2-Robot-Path-Planning-Algorithms/",
+      "image": "assets/uploads/projects/robopath-cover-4f1a2aff-fc34-4c86-8131-4be02f714996.gif",
+      "imageAlt": "Animated visualization of a breadth-first search algorithm exploring a grid environment and guiding a robot along the shortest path around obstacles.",
+      "imageCaption": "Interactive visualization of robotic path planning using Breadth-First Search (BFS).",
+      "gallery": [
+        "assets/uploads/projects/image3-f2fc44dd-2b54-468a-8a63-817d328defa7.png",
+        "assets/uploads/projects/website-image1-97dd7a10-d8c6-46d1-a4eb-302e2d469cd5.png",
+        "assets/uploads/projects/websiteimage2-14d5850a-e504-4835-a336-7d5885a796a4.png"
+      ]
+    },
+    {
       "id": "a3c21b2c-7cc3-4211-b77a-45bd6a7445aa",
       "title": "SafeDrop – IoT-Based Smart Locker System",
       "label": "Embedded Systems & IoT",
