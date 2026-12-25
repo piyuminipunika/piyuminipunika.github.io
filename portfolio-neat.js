@@ -8,10 +8,40 @@ function text(id,v){$(id).textContent=str(v)}
 function bindLink(id,v){const a=$(id),url=safe(v);a.hidden=!url;if(url){a.href=url;a.target='_blank';a.rel='noopener noreferrer'}}
 function tags(values){const n=el('div','tags');arr(values).forEach(v=>n.append(el('span','tag',v)));return n}
 function galleryPhotos(paths,title){const n=el('div','dialog-gallery');arr(paths).filter(x=>safe(x)).forEach((src,i)=>{const a=link('',src,'gallery-photo');const img=image(src,title+' — image '+(i+1));if(a&&img){a.append(img);n.append(a)}});return n;}
+const lab='https://piyuminipunika.github.io/ROS2-Robot-Path-Planning-Algorithms/';
+function projectOptions(p){
+ const robo=/robo\s*path|ROS2-Robot-Path-Planning-Algorithms/i.test([p.title,p.github,p.video].join(' '));
+ return {site:safe(p.liveSite,false)||(robo?lab:''),label:(p.liveLabel||(robo?'Launch Interactive Lab':'Live website'))+' ↗',embed:/^yes$/i.test(p.embedSite||'')||(robo&&!p.embedSite&&!p.liveSite)};
+}
+function projectMedia(p){
+ const {site,label,embed}=projectOptions(p);
+ if(site)append(content,link(label,site,'button primary'));
+ if(site&&embed){
+ const b=el('button','button secondary','Preview website');b.type='button';
+ b.onclick=()=>{const f=el('iframe','site-frame');f.title=p.title;f.setAttribute('sandbox','allow-scripts');f.referrerPolicy='no-referrer';f.src=site;b.replaceWith(f)};
+ content.append(b);
+ }
+ const grid=el('div','demo-grid');
+ const urls=new Set([p.video,...str(p.extraDemos).split(/\s+/)].map(u=>safe(u)).filter(u=>u&&u!==site));
+ urls.forEach(u=>{
+ const box=el('div','demo-box');
+ if(/\.(mp4|webm|mov)([?#]|$)|^https:\/\/github\.com\/user-attachments\/assets\//i.test(u)){
+ const v=el('video');v.controls=true;v.playsInline=true;v.preload='none';v.src=u;v.onerror=()=>v.remove();v.onplay=()=>grid.querySelectorAll('video').forEach(other=>{if(other!==v)other.pause()});box.append(v);
+ }
+ append(box,link('Open demo '+(grid.childElementCount+1)+' ↗',u));grid.append(box)
+ });
+ if(grid.childElementCount)content.append(grid);
+}
+dialog.addEventListener('close',()=>content.replaceChildren());
+const motion=matchMedia('(prefers-reduced-motion: reduce)');
+const observer=new IntersectionObserver(entries=>entries.forEach(({target:v,isIntersecting})=>{
+ if(isIntersecting&&!motion.matches)v.play().catch(()=>v.hidden=true);else v.pause();
+}));
 function openDetail(record,kind){
   text('dialog-title',record.title||'Details');content.replaceChildren();
   const visual=image(record.image,record.imageAlt||record.title,'dialog-cover');
   if(visual)content.append(visual);
+  if(kind==='project')projectMedia(record);
   const meta=[record.organization||record.issuer||record.label,record.status||record.result,formatDate(record.date)].filter(Boolean).join(' · ');
   if(meta)content.append(el('p','kicker',meta));
   if(record.description)content.append(el('p','detail-lead',record.description));
@@ -21,7 +51,7 @@ function openDetail(record,kind){
   const tech=record.technologies||record.tags;if(arr(tech).length)content.append(tags(tech));
   if(arr(record.gallery).length)content.append(galleryPhotos(record.gallery, record.title));
   const links=el('div','detail-links');
-  append(links,link('GitHub repository ↗',record.github,'button primary'),link('Watch demonstration ↗',record.video,'button secondary'),link('Verify credential ↗',record.credentialUrl,'button primary'),link('View certificate / evidence ↗',record.certificate,'button secondary'),link('More information ↗',record.url,'button secondary'));
+  append(links,link('GitHub repository ↗',record.github,'button primary'),link('Watch demonstration ↗',kind==='project'?'':record.video,'button secondary'),link('Verify credential ↗',record.credentialUrl,'button primary'),link('View certificate / evidence ↗',record.certificate,'button secondary'),link('More information ↗',record.url,'button secondary'));
   arr(record.links).forEach(l=>append(links,link(l.label||'Open link ↗',l.url,'button secondary')));
   if(links.childElementCount)content.append(links);
   if(kind==='gallery' && visual)append(content,link('Open original ↗',record.image,'text-link'));
@@ -35,14 +65,27 @@ function projectCard(p){
   const img=image(p.image,p.imageAlt||p.title);
   if(img)visual.append(img);else visual.append(el('span','image-fallback',p.label||'Project'));
   visual.append(el('span','corner-arrow','↗'));
-  const body=el('div','project-body');const meta=el('div','project-meta');append(meta,el('span','category-label',p.label||arr(p.category).map(x=>categories[x]||x).join(' · ')),p.status?el('span','status',p.status):null);
-  append(body,meta,el('h3','',p.title),el('p','card-description',p.description),tags(p.technologies));
-  const actions=el('div','project-actions');append(actions,detailButton('Project details →',p,'project'),link('Code ↗',p.github));
+  if(safe(p.coverClip,false)&&!motion.matches&&!navigator.connection?.saveData){
+ const v=el('video','cover-motion');v.muted=true;v.loop=true;v.playsInline=true;v.preload='none';v.src=p.coverClip;v.onplaying=()=>v.classList.add('ready');v.onerror=()=>v.remove();visual.append(v);observer.observe(v);
+ }
+ if(p.description){
+ const overlay=el('span','summary-layer',p.description);visual.append(overlay);
+ const info=el('button','summary-toggle','Info');info.type='button';info.setAttribute('aria-label','Show summary for '+p.title);
+ const show=on=>{card.classList.toggle('summary-on',on);info.setAttribute('aria-expanded',on);info.textContent=on?'Close':'Info'};
+ show(false);info.onclick=()=>show(!card.classList.contains('summary-on'));card.append(info);
+ card.onfocusout=e=>{if(!card.contains(e.relatedTarget))show(false)};
+ visual.onkeydown=e=>{if(e.key==='Escape')visual.blur()};
+ }
+ const body=el('div','project-body');const meta=el('div','project-meta');append(meta,el('span','category-label',p.label||arr(p.category).map(x=>categories[x]||x).join(' · ')),p.status?el('span','status',p.status):null);
+  append(body,meta,el('h3','',p.title),tags(arr(p.technologies).length>3?[...p.technologies.slice(0,3),"+"+(p.technologies.length-3)]:p.technologies));
+  const actions=el('div','project-actions');const opt=projectOptions(p);append(actions,link(opt.label,opt.site,'text-link launch'),detailButton('Project details →',p,'project'),link('Code ↗',p.github));
   append(body,actions);append(card,visual,body);return card;
 }
 function renderProjects(){
   const root=$('projects');root.replaceChildren();
   const filtered=projects.filter(p=>active==='all'||arr(p.category).includes(active));
+  observer.disconnect();
+  filtered.sort((a,b)=>Number(a.sortRank||Infinity)-Number(b.sortRank||Infinity));
   filtered.forEach(p=>root.append(projectCard(p)));
   if(!filtered.length)root.append(el('p','empty-state','No projects in this category yet.'));
   text('project-count',filtered.length+' '+(filtered.length===1?'project':'projects'));
