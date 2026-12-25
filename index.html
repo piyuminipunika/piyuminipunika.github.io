@@ -2,72 +2,79 @@
 <html lang="en">
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#f7f7f3">
+  <meta name="theme-color" content="#f7f9fc">
   <meta name="description" content="Piyumi Nipunika — engineering undergraduate, robotics projects, autonomous systems and machine learning research.">
   <meta property="og:title" content="Piyumi Nipunika | Robotics & Engineering">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://piyuminipunika.github.io/">
   <title>Piyumi Nipunika | Robotics & Engineering</title>
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css">
-  <script defer src="shared.js"></script><script defer src="script.js"></script>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="portfolio-neat.css">
+  <script defer src="shared.js"></script><script defer src="portfolio-neat.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="topbar">
   <div class="shell topbar-inner">
-    <a class="brand" href="#home"><span class="brand-mark">PN<span>.</span></span><span id="brand-name">Piyumi Nipunika</span></a>
+    <a class="brand" href="#home"><span class="brand-mark" aria-hidden="true" id="brand-initials">PN</span><span id="brand-name">Piyumi Nipunika</span></a>
     <button class="menu small-button" id="menu" aria-controls="navigation" aria-expanded="false">Menu <span aria-hidden="true">☰</span></button>
     <nav id="navigation" aria-label="Main navigation">
-      <a href="#work">Projects</a><a href="#research">Research</a><a href="#recognition">Achievements</a><a href="#skills">Skills</a><a href="#gallery" id="nav-gallery" hidden>Gallery</a><a href="#about">About</a>
+      <a href="#about">About</a><a href="#work">Projects</a><a href="#research">Research</a><a href="#skills">Skills</a><a href="#recognition">Achievements</a><a href="#credentials">Certificates</a><a href="#gallery" id="nav-gallery" hidden>Gallery</a>
     </nav>
-    <a class="contact-link" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
+    <a class="contact-link" href="#contact">Contact</a>
     <button id="theme" class="theme-toggle" aria-label="Switch to dark mode" title="Switch theme">◐</button>
   </div>
 </header>
 <main id="main">
   <section class="hero shell" id="home" aria-labelledby="hero-name">
     <div class="hero-copy">
-      <div class="hero-location"><i></i><span id="location">Sri Lanka</span><span class="small-divider"></span><span id="role">Electrical & Electronic Engineering Undergraduate</span></div>
-      <h1 id="hero-name">Piyumi<br>Nipunika<span>.</span></h1>
+      <p class="hero-eyebrow">Hello, I’m</p>
+      <h1 id="hero-name">Piyumi Nipunika</h1>
+      <p class="hero-role" id="role">Electrical & Electronic Engineering Undergraduate</p>
+      <div class="hero-affiliation"><span id="university">University of Peradeniya</span><span aria-hidden="true">·</span><span id="location">Sri Lanka</span></div>
       <h2 id="headline">Engineering intelligent, autonomous systems.</h2>
-      <p id="intro">I explore robotics, machine learning and autonomous navigation through hands-on hardware, simulation and research.</p>
-      <div class="hero-actions"><a class="button primary" href="#work">Explore my work <span aria-hidden="true">↓</span></a><a class="button secondary" id="hero-github" href="https://github.com/piyuminipunika" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a><a class="button secondary" id="hero-cv" hidden>View CV <span aria-hidden="true">↗</span></a></div>
-      <div class="hero-foot"><span class="uni-symbol" aria-hidden="true">◇</span><span id="university">University of Peradeniya</span></div>
+      <p class="hero-intro" id="intro">I explore robotics, machine learning and autonomous navigation through hands-on hardware, simulation and research.</p>
+      <div class="hero-actions"><a class="button primary" href="#work">View my projects <span aria-hidden="true">→</span></a><a class="button secondary" id="hero-github" href="https://github.com/piyuminipunika" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a><a class="button secondary" id="hero-cv" hidden>View CV <span aria-hidden="true">↗</span></a></div>
     </div>
-    <div class="hero-visual">
-      <div class="hero-image-frame"><img id="hero-image" src="assets/images/fpga-robot.jpeg" alt="Piyumi's FPGA line-follower robot viewed from above" fetchpriority="high"><div class="hero-image-label"><span class="image-dot"></span><span id="hero-image-label">Hardware build / FPGA line follower</span></div></div>
-      <div class="hero-inset"><img src="assets/images/turtlebot-navigation.png" alt="TurtleBot3 navigation simulation"><div>Robotics in simulation <span>↗</span></div></div>
-      <span class="hero-visual-caption">From hardware to autonomy</span>
-    </div>
+    <aside class="hero-aside" aria-label="Research interests">
+      <div class="profile-avatar"><div id="profile-initials" class="avatar-initials" aria-hidden="true">PN</div><img id="hero-image" alt="" hidden></div>
+      <div class="interest-content"><h2>Research interests</h2><ul class="interest-list"><li>Autonomous navigation</li><li>Robot learning</li><li>Computer vision</li><li>Embedded systems</li></ul></div>
+    </aside>
   </section>
-  <div class="focus-band"><div class="shell focus-content"><span>Research interests</span><span>Autonomous navigation</span><span>Robot learning</span><span>Computer vision</span><span>Embedded systems</span></div></div>
+  <section id="about" class="section shell">
+    <div class="section-header"><h2>About me</h2></div>
+    <div class="about-layout"><p id="about-text" class="about-text"></p><div class="education"><span class="education-label">Education</span><strong id="about-university">University of Peradeniya</strong><span id="education">Electrical & Electronic Engineering · Faculty of Engineering</span></div></div>
+  </section>
   <section id="work" class="section shell">
-    <div class="section-header"><div><span class="kicker">Portfolio</span><h2>Selected work<span>.</span></h2></div><p>Practical projects across robotics, machine learning and embedded systems.</p></div>
+    <div class="section-header"><div><h2>Projects</h2><p>Robotics, embedded systems and machine learning.</p></div></div>
     <div class="filters-row"><div id="filters" class="filters" role="group" aria-label="Filter projects"></div><p id="project-count" aria-live="polite"></p></div>
     <div class="project-grid" id="projects"><p class="muted">Loading projects…</p></div>
     <div id="learning" class="learning-panel" hidden></div>
   </section>
-  <section id="research" class="research-section">
-    <div class="shell section">
-      <div class="section-header"><div><span class="kicker">Research</span><h2>Exploring the next step<span>.</span></h2></div><p>Developing methods for intelligent systems to navigate challenging environments.</p></div>
-      <div id="research-list" class="research-grid"></div>
-    </div>
+  <section id="research" class="section shell">
+    <div class="section-header"><div><h2>Research</h2><p>Current studies, experiments and research progress.</p></div></div>
+    <div id="research-list" class="research-grid"></div>
+  </section>
+  <section id="skills" class="section shell">
+    <div class="section-header"><h2>Technical skills</h2></div>
+    <div id="skill-grid" class="skill-grid"></div>
   </section>
   <section id="recognition" class="section shell">
-    <div class="section-header"><div><span class="kicker">Milestones</span><h2>Achievements & credentials<span>.</span></h2></div><p>Competitions, continuous learning and professional development.</p></div>
-    <div class="recognition-layout"><div><h3 class="subheading">Competitions & achievements</h3><div id="achievements" class="recognition-list"></div></div><div><h3 class="subheading">Courses & certificates</h3><div id="certificates" class="recognition-list"></div></div></div>
+    <div class="section-header"><div><h2>Achievements & competitions</h2><p>Competitions, awards and other milestones.</p></div></div>
+    <div id="achievements" class="recognition-list"></div>
   </section>
-  <section id="skills" class="skills-section"><div class="shell section">
-    <div class="section-header"><div><span class="kicker">Technical toolkit</span><h2>Skills & technologies<span>.</span></h2></div><p>The tools and methods I use to bring ideas to life.</p></div>
-    <div id="skill-grid" class="skill-grid"></div>
-  </div></section>
-  <section id="gallery" class="section shell" hidden><div class="section-header"><div><span class="kicker">Gallery</span><h2>Moments & milestones<span>.</span></h2></div><p>Photos from projects, events and experiences.</p></div><div id="gallery-grid" class="gallery-grid"></div></section>
-  <section id="about" class="section shell">
-    <div class="about-card"><div class="about-image" id="about-image"><img src="assets/images/fpga-sensors.jpeg" alt="Close-up of Piyumi's FPGA robot sensor array" loading="lazy"></div><div class="about-copy"><span class="kicker">About me</span><h2>Curiosity meets engineering<span>.</span></h2><p id="about-text"></p><div class="education"><span class="uni-symbol" aria-hidden="true">◇</span><div><strong id="about-university"></strong><span id="education"></span></div></div></div></div>
+  <section id="credentials" class="section shell">
+    <div class="section-header"><div><h2>Courses & certificates</h2><p>Professional development and verified credentials.</p></div></div>
+    <div id="certificates" class="recognition-list"></div>
   </section>
-  <section id="contact" class="contact-section"><div class="shell contact-content"><div><span class="kicker">Contact</span><h2>Let's connect<span>.</span></h2><p>I'm interested in robotics research, engineering collaborations and opportunities to learn.</p></div><div id="contact-links" class="contact-actions"></div></div></section>
+  <section id="gallery" class="section shell" hidden>
+    <div class="section-header"><h2>Photo gallery</h2></div><div id="gallery-grid" class="gallery-grid"></div>
+  </section>
+  <section id="contact" class="section shell contact-section">
+    <div class="contact-content"><div><h2>Let's connect</h2><p>I'm interested in robotics research and engineering collaborations.</p></div><div id="contact-links" class="contact-actions"></div></div>
+  </section>
 </main>
-<footer class="footer"><div class="shell footer-inner"><span>© <span id="year"></span> <span id="footer-name">Piyumi Nipunika</span></span><span>Robotics · Research · Engineering</span><a href="admin.html">Portfolio Studio <span aria-hidden="true">↗</span></a></div></footer>
+<footer class="footer"><div class="shell footer-inner"><span>© <span id="year"></span> <span id="footer-name">Piyumi Nipunika</span></span><a href="admin.html">Portfolio Studio <span aria-hidden="true">↗</span></a></div></footer>
 <dialog id="detail-dialog" aria-labelledby="dialog-title"><div class="dialog-head"><h2 id="dialog-title"></h2><button class="small-button" id="close-dialog" aria-label="Close details">Close ×</button></div><div id="dialog-content"></div></dialog>
 <div id="load-error" role="alert" class="load-error" hidden></div>
 </body></html>
