@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "projects": [
+    {
+      "id": "fpga",
+      "title": "FPGA line-follower robot",
+      "category": [
+        "robotics",
+        "hardware"
+      ],
+      "label": "Embedded robotics",
+      "status": "Public project",
+      "description": "A physical robot controlled with Verilog: sensing the line, adjusting motor speed with PWM and recovering when the line is lost.",
+      "details": "The repository documents the hardware and HDL control logic. The photos show the physical build, including the sensors and chassis.",
+      "technologies": [
+        "FPGA",
+        "Verilog",
+        "Motor control"
+      ],
+      "image": "assets/images/fpga-sensors.jpeg",
+      "imageAlt": "Close-up of the FPGA line-follower robot's front infrared sensor array",
+      "imageCaption": "Hardware photograph · IR sensor array",
+      "gallery": [
+        "assets/images/fpga-robot.jpeg",
+        "assets/images/fpga-bottom.jpeg"
+      ],
+      "github": "https://github.com/piyuminipunika/fpga-line-follower-robot",
+      "video": ""
+    },
+    {
+      "id": "turtlebot",
+      "title": "TurtleBot3 indoor navigation",
+      "category": [
+        "robotics"
+      ],
+      "label": "Autonomous navigation",
+      "status": "Simulation project",
+      "description": "From an unknown house to named destinations: mapping with SLAM, localization with AMCL and navigation with Nav2.",
+      "details": "The public repository describes the TurtleBot3 Waffle Pi setup, frontier exploration, saved maps and room navigation. Demonstrations were recorded in simulation.",
+      "technologies": [
+        "ROS 2",
+        "Gazebo",
+        "SLAM & Nav2"
+      ],
+      "image": "assets/images/turtlebot-navigation.png",
+      "imageAlt": "TurtleBot3 navigation demonstration showing the robot's simulated navigation environment",
+      "imageCaption": "Simulation · frame from the navigation demo",
+      "gallery": [
+        "assets/images/turtlebot-mapping.png"
+      ],
+      "github": "https://github.com/piyuminipunika/turtlebot3-autonomous-navigation-ros2",
+      "video": "https://github.com/user-attachments/assets/3923b081-d822-4a98-8d88-b78218e747d0"
+    },
+    {
+      "id": "obstacles",
+      "title": "Sense, decide, avoid.",
+      "category": [
+        "robotics"
+      ],
+      "label": "Robot control",
+      "status": "Simulation project",
+      "description": "A LiDAR-guided mobile robot using a finite state machine to move, stop, turn and recover as it encounters obstacles.",
+      "details": "The controller uses sensor readings to select motion states and adjust speed. The repository includes its Gazebo environment and a recorded demonstration.",
+      "technologies": [
+        "ROS 2 Jazzy",
+        "LiDAR",
+        "Python & FSM"
+      ],
+      "image": "assets/images/obstacle-avoidance.png",
+      "imageAlt": "Gazebo simulation of a mobile robot avoiding obstacles with a LiDAR-based state machine",
+      "imageCaption": "Simulation · frame from the obstacle-avoidance demo",
+      "gallery": [],
+      "github": "https://github.com/piyuminipunika/ROS2-Obstacle-Avoidance-Robot",
+      "video": ""
+    },
+    {
+      "id": "mnist",
+      "title": "Neuro Vision: MNIST study",
+      "category": [
+        "ml"
+      ],
+      "label": "Machine learning",
+      "status": "Coursework study",
+      "description": "A comparative study of image features, classical classifiers, neural networks and clustering for handwritten digits.",
+      "details": "The repository contains notebooks, exported figures and evaluation files. The cover shows dataset samples; the gallery contains the project’s exported evaluation plots. Experimental details are documented with the source.",
+      "technologies": [
+        "PyTorch",
+        "scikit-learn",
+        "CNN & clustering"
+      ],
+      "image": "assets/images/mnist-samples.png",
+      "imageAlt": "A mosaic of handwritten MNIST digit samples used by the Neuro Vision project",
+      "imageCaption": "Dataset samples · original project asset",
+      "gallery": [
+        "assets/images/mnist-confusion.png",
+        "assets/images/mnist-comparison.png"
+      ],
+      "github": "https://github.com/piyuminipunika/Neuro-Vision-MNIST",
+      "video": ""
+    }
+  ]
+}
