@@ -52,6 +52,19 @@
   ],
   "achievements": [
     {
+      "id": "498f65cd-0fc8-4624-a789-57dc245e16d3",
+      "title": "PeraBots 2025 – Grand Finalist",
+      "organization": "Electrical & Electronic Engineering Society (EEES), University of Peradeniya",
+      "date": "2025-06-29",
+      "result": "Grand Finalist – University Category",
+      "description": "Grand Finalist in the University Category of PeraBots 2025, representing the University of Peradeniya as a member of Team Robot Wanderers.",
+      "details": "Competed in the University Category of the PeraBots 2025 Robotics Competition as a member of Team Robot Wanderers, representing the University of Peradeniya.\n\nOur team advanced to the Grand Finale, held on 29 June 2025 at the University of Peradeniya. This experience strengthened my practical robotics knowledge, engineering problem-solving, teamwork, and technical collaboration skills.",
+      "image": "assets/uploads/achievements/perabots-cover-9cb9d86e-475d-4bff-9742-22b25205bc9a.jpg",
+      "gallery": [],
+      "certificate": "assets/uploads/achievements/perabots-finalist-5f12133a-8562-41ec-a0bc-1b4189e3f42a.jpg",
+      "url": ""
+    },
+    {
       "id": "ee722e6f-d8ab-43ff-8d9d-ba0bccfdd0b7",
       "title": "University Colours 2025 – Netball",
       "organization": "University of Peradeniya",
