@@ -2,6 +2,42 @@
   "version": 1,
   "projects": [
     {
+      "id": "bc6d9b11-1fba-41a4-b729-7f453366d431",
+      "title": "Smart Sensor Fusion Node",
+      "label": "Sensor Fusion & Embedded Intelligence",
+      "status": "Academic Project",
+      "category": [
+        "hardware",
+        "software",
+        "embedded systems",
+        "iot"
+      ],
+      "description": "An ESP32-based intelligent sensing node combining response-aware Kalman filtering, multi-sensor calibration, GPS localization and real-time MQTT telemetry with SCADA integration.",
+      "details": "A distributed IoT-based temperature monitoring system developed to investigate sensor reliability, measurement uncertainty and real-time sensor fusion using embedded processing.\n\nThe system integrates DS18B20 and DHT22 sensors with complementary thermal response characteristics. A linear calibration model aligns the sensor measurements before fusion.\n\nA response-aware one-dimensional Sequential Kalman Filter dynamically adjusts the contribution of each sensor according to the rate of temperature change and experimentally determined thermal time constants:\n\n• DS18B20 – 9.3 seconds\n• DHT22 – 80.9 seconds\n\nThis approach aims to balance rapid transient detection with stable environmental measurements.\n\nThe ESP32 performs sensor acquisition, calibration and filtering locally. A NEO-6M GPS module provides geographical positioning, while temperature estimates, humidity and location data are transmitted as structured JSON payloads over Wi-Fi using MQTT.\n\nThe system integrates with an Ignition SCADA dashboard for real-time monitoring and visualization.\n\nThe project combines mathematical modelling, statistical estimation, embedded programming, wireless communication and industrial monitoring technologies.",
+      "technologies": [
+        "Kalman Filter",
+        "Sensor Fusion",
+        "ESP32",
+        "Signal Processing",
+        "Statistical Estimation",
+        "Sensor Calibration",
+        "Mathematical Modelling",
+        "MQTT",
+        "Ignition SCADA",
+        "GPS",
+        "DS18B20",
+        "DHT22",
+        "IoT",
+        "Embedded Systems"
+      ],
+      "github": "https://github.com/piyuminipunika/Smart-Sensor-Fusion-Node",
+      "video": "",
+      "image": "assets/uploads/projects/scada-7f70510e-e105-478b-9d0b-aabc3d7432bf.png",
+      "imageAlt": "",
+      "imageCaption": "",
+      "gallery": []
+    },
+    {
       "id": "bd0a978e-32d0-44ba-97f8-78e243985f94",
       "title": "RoboPath Lab",
       "label": "Robotics & Autonomous Navigation",
