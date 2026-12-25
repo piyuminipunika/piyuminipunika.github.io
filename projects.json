@@ -53,12 +53,12 @@
     },
     {
       "id": "obstacles",
-      "title": "Sense, decide, avoid.",
+      "title": "Obstacle Avoiding Robot",
       "category": [
         "robotics"
       ],
       "label": "Robot control",
-      "status": "Simulation project",
+      "status": "Simulation project (Gazebo)",
       "description": "A LiDAR-guided mobile robot using a finite state machine to move, stop, turn and recover as it encounters obstacles.",
       "details": "The controller uses sensor readings to select motion states and adjust speed. The repository includes its Gazebo environment and a recorded demonstration.",
       "technologies": [
