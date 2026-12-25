@@ -2,6 +2,41 @@
   "version": 1,
   "projects": [
     {
+      "id": "a3c21b2c-7cc3-4211-b77a-45bd6a7445aa",
+      "title": "SafeDrop – IoT-Based Smart Locker System",
+      "label": "Embedded Systems & IoT",
+      "status": "Academic Team Project | Working Prototype",
+      "category": [
+        "hardware",
+        "software",
+        "embedded systems",
+        "iot"
+      ],
+      "description": "An ESP32-based smart locker system integrating OTP authentication, electronic locking, camera monitoring and a web-based management dashboard for secure and convenient storage.",
+      "details": "SafeDrop is an IoT-enabled smart locker system developed as a collaborative embedded systems project at the University of Peradeniya. The project addresses the need for secure and convenient temporary storage in public spaces, tourist destinations, residential complexes and commercial environments.\n\nThe system integrates an ESP32 microcontroller, six-digit OTP authentication, a matrix keypad, an OLED display, a solenoid locking mechanism and an ESP32-CAM module. Wi-Fi communication enables interaction between the embedded hardware and a web-based management dashboard.\n\nThe development process involved circuit prototyping, embedded firmware development, hardware integration, API communication and physical prototype assembly. Deep-sleep functionality and push-button wake-up were incorporated to support energy-efficient operation.\n\nThe project demonstrates the integration of embedded electronics, IoT communication and web technologies into a practical smart storage solution.",
+      "technologies": [
+        "ESP32",
+        "ESP32-CAM",
+        "Embedded C++",
+        "Arduino Framework",
+        "PlatformIO",
+        "IoT",
+        "Wi-Fi",
+        "API Integration",
+        "OLED Display",
+        "Electronic Locking",
+        "Circuit Prototyping",
+        "Power Management",
+        "Hardware-Software Integration"
+      ],
+      "github": "https://github.com/piyuminipunika/SafeDrop",
+      "video": "https://github.com/user-attachments/assets/03dc1bad-8465-420a-adb1-aecdcccde0e1",
+      "image": "https://raw.githubusercontent.com/piyuminipunika/SafeDrop/main/assets/images/prototype.jpeg",
+      "imageAlt": "SafeDrop smart locker prototype featuring a numeric keypad, OLED display, camera and LED indicators alongside a laptop displaying the OTP management dashboard.",
+      "imageCaption": "SafeDrop working prototype with integrated hardware and web-based locker management dashboard.",
+      "gallery": []
+    },
+    {
       "id": "fpga",
       "title": "FPGA line-follower robot",
       "category": [
