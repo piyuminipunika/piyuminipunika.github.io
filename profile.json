@@ -52,6 +52,22 @@
   ],
   "achievements": [
     {
+      "id": "14c258ea-c07d-4d1a-b892-360f0877d454",
+      "title": "RoboRoarZ Sri Lanka 2026 – Grand Finalist",
+      "organization": "IEEE Student Branch, University of Moratuwa · Centre for Advanced Robotics · RoboRoarZ",
+      "date": "",
+      "result": "Grand Finalist",
+      "description": "Grand Finalist at RoboRoarZ Sri Lanka 2026 as a member of Team Synaptech, progressing from Webots maze-solving simulation to physical Smorphi robot development and autonomous navigation.",
+      "details": "Competed in RoboRoarZ Sri Lanka 2026 as a member of Team Synaptech, successfully qualifying for the Grand Finals through a complex maze-solving simulation challenge using Webots.\n\nDuring the two-day on-site Grand Finals at the University of Moratuwa, our team designed, built, and programmed a Smorphi robot to autonomously navigate and solve a physical maze.\n\nThe competition involved mechanical design, electronics integration, robot programming, autonomous navigation, hardware testing, and iterative refinement. Competing alongside local and international teams strengthened my practical robotics knowledge, engineering problem-solving, and technical collaboration skills.",
+      "image": "assets/uploads/achievements/cover-roboroz-59b45b92-9c3e-4286-b979-87512e0616b9.jpg",
+      "gallery": [
+        "assets/uploads/achievements/smorphi1-531c0bf2-d990-4efe-ac82-bfe5552301c2.jpg",
+        "assets/uploads/achievements/smorphi2-c367f0ad-895e-41bf-9351-a08f55ca20d1.jpg"
+      ],
+      "certificate": "assets/uploads/achievements/roboroz-e9c319bf-f95f-4f54-a9c6-cc53e9dfa085.jpg",
+      "url": ""
+    },
+    {
       "id": "498f65cd-0fc8-4624-a789-57dc245e16d3",
       "title": "PeraBots 2025 – Grand Finalist",
       "organization": "Electrical & Electronic Engineering Society (EEES), University of Peradeniya",
