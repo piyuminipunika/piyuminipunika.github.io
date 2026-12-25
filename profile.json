@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "profile": {
+    "name": "Piyumi Nipunika",
+    "role": "Electrical & Electronic Engineering Undergraduate",
+    "headline": "Engineering intelligent, autonomous systems.",
+    "intro": "I explore robotics, machine learning and autonomous navigation through hands-on hardware, simulation and research.",
+    "about": "I'm an Electrical and Electronic Engineering undergraduate at the University of Peradeniya, Sri Lanka. I enjoy connecting sensing, electronics, control and software to build systems that can interact intelligently with their environment. My interests include vision-driven robot learning, autonomous navigation and documenting practical engineering experiments.",
+    "location": "Sri Lanka",
+    "university": "University of Peradeniya",
+    "education": "Electrical & Electronic Engineering · Faculty of Engineering · E/22",
+    "portrait": "",
+    "github": "https://github.com/piyuminipunika",
+    "linkedin": "",
+    "email": "",
+    "resume": ""
+  },
+  "research": [
+    {
+      "id": "robust-visual-nav",
+      "title": "Robust vision-driven deep reinforcement learning",
+      "organization": "Independent research in progress",
+      "status": "In progress",
+      "description": "Comparative evaluation of vision-driven deep reinforcement learning algorithms under visual degradation and unpredictable dynamic obstacle motion.",
+      "details": "Developing a reproducible simulation environment in ROS 2 Jazzy and Gazebo Harmonic; exploring consistent training and evaluation across visual and obstacle-motion conditions. Experiments and results are ongoing.",
+      "tags": ["Deep RL", "Computer vision", "ROS 2", "Gazebo"],
+      "image": "",
+      "gallery": [],
+      "links": []
+    },
+    {
+      "id": "vae-ppo-nav",
+      "title": "Visual navigation with VAE + PPO",
+      "organization": "Research exploration",
+      "status": "In progress",
+      "description": "Exploring visual representations and reinforcement learning for autonomous navigation using RGB images and simulated robot interactions.",
+      "details": "The pipeline connects camera observations, a compact latent representation and a learning-based control policy. The simulation and training pipeline are under development.",
+      "tags": ["VAE", "PPO", "Robot learning"],
+      "image": "",
+      "gallery": [],
+      "links": []
+    }
+  ],
+  "achievements": [],
+  "certificates": [],
+  "skills": [
+    {"id":"robotics","title":"Robotics & simulation","items":["ROS 2 Jazzy","Gazebo Harmonic","RViz2","Nav2","SLAM","AMCL"]},
+    {"id":"ai","title":"AI & machine learning","items":["Python","PyTorch","scikit-learn","CNNs","Reinforcement learning","Computer vision"]},
+    {"id":"hardware","title":"Embedded systems & control","items":["FPGA","Verilog","Motor control","Embedded systems","MATLAB","Control systems"]},
+    {"id":"software","title":"Software & tools","items":["C++","Git & GitHub","Linux","Docker"]}
+  ],
+  "gallery": [],
+  "learning": [
+    {"id":"ros2-lessons","title":"ROS 2: Zero to Advanced","description":"My collection of ROS 2 lessons and practical examples.","url":"https://github.com/piyuminipunika/ROS2-Robotics-Zero-to-Advanced"},
+    {"id":"robopath","title":"RoboPath Lab","description":"Path-planning experiments and algorithm visualizations.","url":"https://github.com/piyuminipunika/ROS2-Robot-Path-Planning-Algorithms"}
+  ]
+}

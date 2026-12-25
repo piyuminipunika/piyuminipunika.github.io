@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https: blob: data:; connect-src 'self' https://api.github.com; object-src 'none'; base-uri 'self'; form-action 'none'">
+<title>Portfolio Studio | Piyumi Nipunika</title><link rel="icon" href="assets/favicon.svg"><link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="admin.css">
+<script defer src="shared.js"></script><script defer src="admin.js"></script>
+</head>
+<body class="studio">
+<header class="studio-header"><a class="brand" href="index.html"><span class="brand-mark">PN<span>.</span></span><span>Portfolio Studio</span></a><div class="studio-header-actions"><span id="header-state" class="pill neutral">Preview mode</span><a class="small-button" href="index.html" target="_blank" rel="noopener noreferrer">View portfolio ↗</a></div></header>
+<main class="studio-layout">
+  <aside class="studio-sidebar">
+    <div class="sidebar-label">Manage website</div>
+    <nav id="sections" class="studio-nav" aria-label="Portfolio content"></nav>
+    <div class="sidebar-bottom"><button type="button" id="backup" class="small-button">Export content backup ↓</button><a class="sidebar-help" href="README.md" target="_blank" rel="noopener noreferrer">Setup guide ↗</a><p>Edits are committed to your GitHub repository after publication.</p></div>
+  </aside>
+  <div class="studio-main">
+    <section class="welcome"><div><span class="kicker">Content manager</span><h1 id="page-heading">Overview</h1><p id="page-description">Manage the information shown on your public portfolio.</p></div><button type="button" id="open-connect" class="button primary">Connect GitHub</button></section>
+    <div id="connect-panel" class="connect-panel" hidden>
+      <div><h2>Connect to your repository</h2><p>Publishing requires a GitHub fine-grained personal access token for <strong>piyuminipunika/piyuminipunika.github.io</strong>, with Contents: read and write.</p><a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener noreferrer" class="text-link">Create a token on GitHub ↗</a></div>
+      <form id="connect-form"><label for="token">GitHub access token</label><div class="token-row"><input id="token" type="password" required autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Paste token here"><button class="button primary" id="connect" type="submit">Connect</button></div><small>Your token stays only in this tab's memory. It is not saved to the repository or browser storage.</small></form>
+      <button type="button" id="disconnect" class="small-button" hidden>Disconnect</button>
+    </div>
+    <p class="notice" id="notice" role="status" hidden></p>
+    <section id="overview" class="overview">
+      <div id="stat-grid" class="stat-grid"></div><div class="overview-panel"><div><span class="kicker">Publish workflow</span><h2>Make your portfolio yours.</h2><p>Choose a section, add an entry, attach photos or certificate files, and publish. Your GitHub Pages site updates after its deployment completes.</p></div><div class="workflow"><span><b>1</b> Connect GitHub</span><span><b>2</b> Edit content & attachments</span><span><b>3</b> Publish to your portfolio</span></div></div>
+    </section>
+    <section id="workspace" class="editor-workspace" hidden>
+      <aside id="entries-panel" class="entries-panel"><div class="entries-heading"><h2 id="list-heading">Entries</h2><button type="button" id="add" class="button primary compact">+ Add</button></div><input type="search" id="search" placeholder="Search entries" aria-label="Search entries"><div id="entries" class="entries"></div></aside>
+      <div class="edit-card"><div class="edit-heading"><div><span id="editor-mode" class="kicker">Edit</span><h2 id="editor-title">Select an entry</h2></div><span id="unsaved" class="pill neutral" hidden>Unsaved changes</span></div>
+        <form id="editor-form"><div id="fields" class="fields"></div><div class="preview-card" id="preview-card"><span class="kicker">Content preview</span><div id="preview"></div></div>
+        <div class="edit-actions"><button type="submit" id="publish" class="button primary">Publish to GitHub ↗</button><button type="button" id="reset" class="button secondary">Reset</button><button type="button" id="delete" class="button danger" hidden>Remove entry</button></div><p id="publish-hint" class="publish-hint">Connect GitHub to publish changes. Previewing does not change your website.</p></form>
+      </div>
+    </section>
+  </div>
+</main>
+</body></html>
